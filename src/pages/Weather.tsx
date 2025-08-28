@@ -281,7 +281,7 @@ export default function Weather() {
               7-Day Forecast
             </h3>
             
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-3">
               {weather.forecast.slice(0, 7).map((day, index) => (
                 <div key={day.date} className="text-center p-4 bg-gray-50 rounded-xl">
                   <div className="text-sm font-medium text-gray-600 mb-2">
@@ -317,7 +317,7 @@ export default function Weather() {
             </h3>
             
             <div className="overflow-x-auto">
-              <div className="flex space-x-4 pb-4" style={{ width: 'max-content' }}>
+               <div className="flex space-x-4 pb-2 pr-2" style={{ width: 'max-content' }}>
                 {Array.from({ length: 24 }, (_, hour) => (
                   <div key={hour} className="text-center p-3 bg-gray-50 rounded-lg min-w-[80px]">
                     <div className="text-sm font-medium text-gray-600 mb-2">

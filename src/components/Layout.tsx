@@ -113,13 +113,16 @@ export default function Layout({ children }: LayoutProps) {
       {/* Content wrapper with left padding on desktop
          - lg:pl-64 reserves 16rem so content doesn't sit under the fixed sidebar */}
       <div className="lg:pl-64">
-        <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 pb-24 lg:pb-8">
+        <main className="with-bottom-nav max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 lg:py-10">
           <div className="animate-fade-in">{children}</div>
         </main>
       </div>
 
       {/* Bottom Navigation (mobile) */}
-      <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 lg:hidden">
+       <nav
+  className="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 lg:hidden"
+   style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+ >
         <div className="flex justify-around items-center py-2">
           {navItems.map(({ path, icon: Icon, label }) => (
             <Link

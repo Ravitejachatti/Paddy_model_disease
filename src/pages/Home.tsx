@@ -243,7 +243,7 @@ export default function Home() {
           <h2 className="text-xl font-semibold text-gray-900 mb-4">
             {translate('weather.forecast')}
           </h2>
-          <div className="grid grid-cols-7 gap-2">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-7 gap-3">
             {weather.forecast.slice(0, 7).map((day, index) => (
               <div key={day.date} className="text-center p-3 bg-gray-50 rounded-lg">
                 <div className="text-sm text-gray-500 mb-1">

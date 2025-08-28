@@ -143,7 +143,7 @@ export default function AddField() {
                   <button
                     key={crop.value}
                     onClick={() => handleInputChange('crop', crop.value)}
-                    className={`p-4 border-2 rounded-xl text-center transition-all ${
+                     className={`p-4 sm:p-5 min-h-[64px] border-2 rounded-xl text-center transition-all ${
                       formData.crop === crop.value
                         ? 'border-primary-500 bg-primary-50'
                         : 'border-gray-200 hover:border-gray-300'
@@ -232,7 +232,7 @@ export default function AddField() {
                   <button
                     key={irrigation.value}
                     onClick={() => handleInputChange('irrigation', irrigation.value)}
-                    className={`p-4 border-2 rounded-xl text-center transition-all ${
+                     className={`p-4 sm:p-5 min-h-[64px] border-2 rounded-xl text-center transition-all ${
                       formData.irrigation === irrigation.value
                         ? 'border-primary-500 bg-primary-50'
                         : 'border-gray-200 hover:border-gray-300'

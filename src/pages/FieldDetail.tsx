@@ -187,7 +187,7 @@ export default function FieldDetail() {
         </div>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
         {/* Today's Tasks */}
         <div className="card p-6">
           <div className="flex items-center justify-between mb-6">

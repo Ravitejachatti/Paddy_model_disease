@@ -60,3 +60,30 @@
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-gray-400;
 }
+
+:root {
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@layer components {
+  /* Bigger tap targets on phones */
+  .btn-primary,
+  .btn-secondary {
+    min-height: 44px; /* recommended touch size */
+  }
+
+  /* Slightly tighter default card padding on phones */
+  .card {
+    @apply p-4 sm:p-6;
+  }
+
+  /* Field card padding responsive */
+  .field-card {
+    @apply p-4 sm:p-6;
+  }
+}
+
+/* Utility for pages that sit above a fixed bottom-nav */
+.with-bottom-nav {
+  padding-bottom: calc(var(--safe-bottom) + 88px); /* ~56px nav + safe area */
+}
